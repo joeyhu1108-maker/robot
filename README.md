@@ -2,4 +2,5 @@
 
 Z.ONE robot commercialization investor microsite.
 
-The public site is served from `site/` through GitHub Pages.
+The `main` branch keeps the editable source copy in `site/`. The public GitHub
+Pages site is published from the `gh-pages` branch.
